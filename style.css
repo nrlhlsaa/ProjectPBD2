@@ -1,0 +1,17 @@
+body {
+  background: #f6f8fb;
+  color: #333;
+}
+.container {
+  max-width: 1100px;
+}
+.table-sm th,
+.table-sm td {
+  vertical-align: middle;
+}
+.card {
+  border-radius: 0.5rem;
+}
+.navbar .nav-link {
+  color: #333;
+}
